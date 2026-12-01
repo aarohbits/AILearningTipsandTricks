@@ -155,3 +155,11 @@ A clear, step-by-step breakdown of licensing tiers and compliant governance for 
 👉  Copilot Studio Standard Harness vs GHCP Copilot Harness
 
 [Copilot Studio Standard Harness vs GHCP Copilot Harness](<11 Copilot Studio Standard Harness vs GHCP Copilot Harness/Copilot_Studio_Harness_Strategy_Aroh_2026.pdf>)
+
+
+
+#   End-to-End Data & AI Microsoft Fabric and Azure OpenAI -Aroh's Notes  - 01 Dec  2026
+
+👉  End-to-End Data & AI Microsoft Fabric and Azure OpenAI - Aroh Notes
+
+[End-to-End Data & AI Microsoft Fabric and Azure OpenAI - Aroh Notes](<12 End-to-End Data & AI Microsoft Fabric  Azure OpenAI/End-to-End Data & AI Microsoft Fabric and Azure OpenAI - Aroh Notes.pdf>)
